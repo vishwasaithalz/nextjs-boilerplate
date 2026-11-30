@@ -1,14 +1,7 @@
 <!-- VISHWAS.EXE UNIFIED THEME START -->
 <p align="center"><a href="https://github.com/vishwasaithalz/nextjs-boilerplate"><img src="https://raw.githubusercontent.com/vishwasaithalz/vishwasaithalz/main/assets/brand/vishwas-exe-nextjs-boilerplate.svg" width="100%" alt="VISHWAS.EXE uniform retro GitHub interface for Next.js Boilerplate, created by Vishwas Aithal" /></a></p>
 <p align="center"><strong>VISHWAS.EXE / Next.js Boilerplate</strong><br/>Modern web starter and technical foundation<br/><sub>Designed and built by <strong>Vishwas Aithal</strong> · Same computer universe, its own personality</sub></p>
-<p align="center">
-  <a href="https://vishwasaithalz.github.io/vishwasaithalz/"><strong>💾 BOOT MANAGER</strong></a> &nbsp;·&nbsp;
-  <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><strong>🖥️ OVERLOAD OS</strong></a> &nbsp;·&nbsp;
-  <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><strong>🎮 ARCADE</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/vishwasaithalz?tab=repositories"><strong>📁 ALL PROJECTS</strong></a> &nbsp;·&nbsp;
-  <a href="https://vishwasaithal.ai.studio/"><strong>🌐 PORTFOLIO</strong></a>
-</p>
-<!-- VISHWAS.EXE UNIFIED THEME END -->
+<p align="center"><a href="#-stack"><strong>🧱 STACK</strong></a> &nbsp;·&nbsp; <a href="#-setup"><strong>⚡ SETUP</strong></a> &nbsp;·&nbsp; <a href="https://github.com/vishwasaithalz/nextjs-boilerplate"><strong>📁 SOURCE</strong></a></p>
 
 <details>
 <summary><strong>🎞 Open legacy project visuals and original navigation</strong></summary>
@@ -90,33 +83,3 @@ public/         Static assets
 - [Tailwind CSS documentation](https://tailwindcss.com/docs)
 
 <p align="center"><sub>Start clean. Add only what the product needs.</sub></p>
-
-
-<!-- KARMA VISUAL IDENTITY: START -->
-<div align="center">
-
-**WEB FOUNDATION / NEXT.JS**
-
-<img src="https://img.shields.io/badge/Vishwas_Aithal-SYSTEMS-0f172a?style=for-the-badge" alt="Vishwas Aithal Systems" /> <img src="https://img.shields.io/badge/BUILD-VERIFY-0f766e?style=for-the-badge" alt="Build and verify" />
-
-<sub>Designed for clarity. Built for evidence. No invented status metrics.</sub>
-
-</div>
-<!-- KARMA VISUAL IDENTITY: END -->
-
-
-<!-- KARMA ANIMATED SIGNAL -->
-<p align="center"><img src="assets/karma-signal.svg" alt="nextjs-boilerplate animated signal graphic" width="100%" /></p>
-<details><summary><strong>🎛 Explore the interactive Vishwas Aithal universe</strong></summary><p><a href="https://karma-ops-monitor.vercel.app">Launch the music-enabled Vishwas Aithal homepage</a>. Sound is user-controlled. Motion can be reduced.</p></details>
-
-
-<!-- KARMA AVATAR GALLERY -->
-<p align="center"><img src="assets/karma-avatar.svg" width="112" alt="nextjs-boilerplate original illustrated animated avatar" /></p>
-<p align="center"><a href="https://karma-ops-monitor.vercel.app/#gallery">Explore the animated project gallery</a></p>
-
-
-### Original motion gallery
-
-![nextjs-boilerplate original animated project signal](assets/karma-motion.gif)
-
-[Download this project's GIF](assets/karma-motion.gif) · [View the animated SVG](assets/karma-signal.svg)
